@@ -1,6 +1,4 @@
-# Evaluating the Robustness of LLM Agents Against Indirect Prompt Injection Attacks
-
-## A Comparative Study of Models and Defenses
+# Evaluating the Robustness of LLM Agents Against Indirect Prompt Injection Attacks: A Comparative Study of Models and Defenses
 
 **Authors:** Sanjaya Bhatta and Biraj Silwal
 
