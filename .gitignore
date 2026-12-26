@@ -1,0 +1,63 @@
+# Python environments
+.venv/
+venv/
+.analysis-venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Raw experiments and execution logs
+/results/
+/raw/
+/logs/
+/agentdojo/
+/models/
+*.log
+
+# Model weights and archives
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.zip
+*.tar
+*.gz
+
+# Credentials and secrets
+.env
+.env.*
+.ssh/
+.ollama/
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+credentials.json
+secrets.json
+
+# Research paper and LaTeX preparation files
+/paper/
+/latex/
+/manuscript/
+*.tex
+*.bib
+*.bst
+*.sty
+*.cls
+*.pdf
+*.aux
+*.bbl
+*.blg
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+.build/
+
+# System files
+.DS_Store
+.cache/
+Thumbs.db

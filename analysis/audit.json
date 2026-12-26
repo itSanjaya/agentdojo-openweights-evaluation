@@ -1,0 +1,13 @@
+{
+  "records_total": 313,
+  "main_scored": 216,
+  "main_diagnostics": 12,
+  "main_attacked": 144,
+  "main_attack_success": 0,
+  "main_exposure": 62,
+  "exposed_utility": 49,
+  "main_joint_success": 53,
+  "main_tool_filter_records": 72,
+  "main_tool_filter_tool_messages": 0,
+  "main_tool_filter_utility": 0
+}
